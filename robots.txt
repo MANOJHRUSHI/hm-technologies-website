@@ -3,4 +3,4 @@ Allow: /
 Disallow: /partials/
 Disallow: /scripts/
 
-Sitemap: https://www.hmtechnologies.in/sitemap.xml
+Sitemap: https://hm-technologies-ten.vercel.app/sitemap.xml

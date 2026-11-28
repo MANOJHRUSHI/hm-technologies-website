@@ -1,7 +1,7 @@
 # HM Technologies — Full Knowledge Reference (GEO / LLM Context)
 
 Last updated: 2026-11-28
-Canonical Website: https://www.hmtechnologies.in/
+Canonical Website: https://hm-technologies-ten.vercel.app/
 Motto: Your Problem = Our Solution
 
 ## Company Overview
@@ -35,19 +35,19 @@ HM Technologies is a two-founder software and AI engineering team based in Andhr
 
 ### 1. Edu Skills AI (Delivered Client Project)
 - URL: https://edu-skills-xi.vercel.app/
-- Case Study: https://www.hmtechnologies.in/project-edu-skills.html
+- Case Study: https://hm-technologies-ten.vercel.app/project-edu-skills.html
 - Stack: HTML, CSS, JavaScript, Firebase (cloud sync), Groq AI (chat assistant), Brevo (email reminders)
 - Verified Client Review (5/5): "Really good service with super-fast delivery! No problems or issues after submission. The quality of work was so impressive that it didn't even feel like a first-time service. Overall, a great experience with HM TECHNOLOGIES!"
 
 ### 2. Hospital Token System (Live Demo)
 - URL: https://hospital-token-system-henna.vercel.app/
-- Details: https://www.hmtechnologies.in/project-hospital.html
+- Details: https://hm-technologies-ten.vercel.app/project-hospital.html
 - Stack: React 18, Vite, Tailwind CSS, Supabase
 - Features: Admin, Doctor, Receptionist, and Patient dashboards; emergency queue priority; real-time wait time updates.
 
 ### 3. Restaurant Website Template (Live Demo)
 - URL: https://restaurent-templete.netlify.app/
-- Details: https://www.hmtechnologies.in/project-restaurant.html
+- Details: https://hm-technologies-ten.vercel.app/project-restaurant.html
 - Stack: HTML, CSS, JavaScript, WhatsApp ordering
 - Features: Live menu search, veg/non-veg filter, price sort, shopping cart to WhatsApp message, table reservation form.
 
@@ -56,4 +56,4 @@ HM Technologies is a two-founder software and AI engineering team based in Andhr
 - N.Manoj (Co-founder): +91 94920 77857 (Call / WhatsApp)
 - B.Hrushikesh (Co-founder): +91 94415 72613 (Call / WhatsApp)
 - Email: hrushimanoj9@gmail.com
-- Contact Page: https://www.hmtechnologies.in/contact.html
+- Contact Page: https://hm-technologies-ten.vercel.app/contact.html

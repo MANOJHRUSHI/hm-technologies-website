@@ -14,7 +14,7 @@ const HM_CONFIG = {
   restaurantDemoUrl: "https://restaurent-templete.netlify.app/",
   hospitalLiveUrl: "https://hospital-token-system-henna.vercel.app/",
   eduLiveUrl: "https://edu-skills-xi.vercel.app/",
-  siteUrl: "https://www.hmtechnologies.in",
+  siteUrl: "https://hm-technologies-ten.vercel.app",
   lastUpdated: "2026-11-28",
   socials: {
     instagram: "",

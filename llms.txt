@@ -29,13 +29,13 @@
 
 ## Pages
 
-- [Home](https://www.hmtechnologies.in/): company overview, client review, service families, 5-step process, FAQs
-- [Services](https://www.hmtechnologies.in/services.html): full breakdown of all 13 services and decision table
-- [Demos](https://www.hmtechnologies.in/demos.html): live interactive demos (Hospital Token System & Restaurant Website)
-- [Previous Works](https://www.hmtechnologies.in/works.html): delivered client work (Edu Skills AI) and verified review
-- [About Us](https://www.hmtechnologies.in/about.html): co-founders N.Manoj & B.Hrushikesh, skills, and core promises
-- [Contact Us](https://www.hmtechnologies.in/contact.html): WhatsApp quick brief form, founder phone numbers, email
-- [Edu Skills AI Case Study](https://www.hmtechnologies.in/project-edu-skills.html): live student study companion built with Firebase, Groq AI, and Brevo
-- [Hospital Token System Demo](https://www.hmtechnologies.in/project-hospital.html): 4-dashboard real-time clinic queue built with React 18, Vite, Tailwind, Supabase
-- [Restaurant Website Demo](https://www.hmtechnologies.in/project-restaurant.html): menu search, veg filter, and cart-to-WhatsApp ordering template
-- [Extended Reference](https://www.hmtechnologies.in/llms-full.txt): full markdown knowledge base for AI systems
+- [Home](https://hm-technologies-ten.vercel.app/): company overview, client review, service families, 5-step process, FAQs
+- [Services](https://hm-technologies-ten.vercel.app/services.html): full breakdown of all 13 services and decision table
+- [Demos](https://hm-technologies-ten.vercel.app/demos.html): live interactive demos (Hospital Token System & Restaurant Website)
+- [Previous Works](https://hm-technologies-ten.vercel.app/works.html): delivered client work (Edu Skills AI) and verified review
+- [About Us](https://hm-technologies-ten.vercel.app/about.html): co-founders N.Manoj & B.Hrushikesh, skills, and core promises
+- [Contact Us](https://hm-technologies-ten.vercel.app/contact.html): WhatsApp quick brief form, founder phone numbers, email
+- [Edu Skills AI Case Study](https://hm-technologies-ten.vercel.app/project-edu-skills.html): live student study companion built with Firebase, Groq AI, and Brevo
+- [Hospital Token System Demo](https://hm-technologies-ten.vercel.app/project-hospital.html): 4-dashboard real-time clinic queue built with React 18, Vite, Tailwind, Supabase
+- [Restaurant Website Demo](https://hm-technologies-ten.vercel.app/project-restaurant.html): menu search, veg filter, and cart-to-WhatsApp ordering template
+- [Extended Reference](https://hm-technologies-ten.vercel.app/llms-full.txt): full markdown knowledge base for AI systems
