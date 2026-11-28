@@ -260,7 +260,7 @@ h1,h2,h3{font-family:var(--fd);font-weight:800;line-height:1.02;letter-spacing:-
 .dgrid .tile{background:#ffffff0c;border-color:#ffffff22;color:var(--text-d)}.dgrid .tile h3{color:#fff}.dgrid .tile p{color:var(--mute-d)}
 
 /* service big blocks */
-.svc{position:sticky;top:calc(84px + var(--i)*18px);border-radius:36px;padding:clamp(26px,4vw,56px);margin-bottom:24px;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(20px,4vw,60px);background:linear-gradient(135deg,#171E4E,#0B1030);border:1px solid #ffffff1f;color:#fff;box-shadow:0 30px 60px -30px rgba(11,16,48,.55)}
+.svc{position:sticky;top:calc(84px + var(--i)*18px);scroll-margin-top:110px;border-radius:36px;padding:clamp(26px,4vw,56px);margin-bottom:24px;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(20px,4vw,60px);background:linear-gradient(135deg,#171E4E,#0B1030);border:1px solid #ffffff1f;color:#fff;box-shadow:0 30px 60px -30px rgba(11,16,48,.55)}
 .svc .num{font-family:var(--fd);font-weight:800;font-size:clamp(80px,12vw,180px);line-height:.85;letter-spacing:-.06em;background:linear-gradient(135deg,var(--c1),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
 .svc h3{font-size:clamp(28px,3.6vw,52px);margin:14px 0;color:#fff}
 .svc p{color:var(--mute-d)}
