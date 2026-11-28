@@ -1,0 +1,12 @@
+{
+  "name": "HM Technologies",
+  "short_name": "HM Tech",
+  "description": "Your Problem = Our Solution. Websites, apps, AI bots, automations and more, built by HM Technologies.",
+  "start_url": "/index.html",
+  "display": "browser",
+  "background_color": "#FBFAF7",
+  "theme_color": "#FBFAF7",
+  "icons": [
+    { "src": "assets/images/logo.png", "sizes": "480x480", "type": "image/png", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hospital Token System: Clinic Queue App Demo - HM Technologies</title>
+<meta name="description" content="Explore HM Technologies' live Hospital Token System demo: real-time clinic token queue with admin, doctor, receptionist, and patient dashboards plus emergency priority.">
+<meta name="keywords" content="hospital token system demo, clinic queue management software, patient token app React Supabase, HM Technologies">
+<meta name="author" content="HM Technologies">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#FBFAF7">
+<meta name="geo.region" content="IN-AP"><meta name="geo.placename" content="Andhra Pradesh, India">
+<link rel="canonical" href="https://www.hmtechnologies.in/project-hospital.html">
+<meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="HM Technologies">
+<meta property="og:title" content="Hospital Token System: Live Clinic Queue Demo - HM Technologies">
+<meta property="og:description" content="Real-time token queue for clinics and hospitals with 4 dashboards (admin, doctor, receptionist, patient), emergency priority, and live wait times.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.hmtechnologies.in/project-hospital.html">
+<meta property="og:image" content="https://www.hmtechnologies.in/assets/images/shot-hospital.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hospital Token System: Live Clinic Queue Demo - HM Technologies">
+<meta name="twitter:description" content="Real-time token queue for clinics and hospitals with 4 dashboards (admin, doctor, receptionist, patient), emergency priority, and live wait times.">
+<meta name="twitter:image" content="https://www.hmtechnologies.in/assets/images/shot-hospital.jpg">
+<link rel="icon" type="image/png" href="assets/images/logo.png">
+<link rel="apple-touch-icon" href="assets/images/logo.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/styles/main.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Hospital Token System","applicationCategory":"MedicalApplication","operatingSystem":"Web","url":"https://hospital-token-system-henna.vercel.app/","image":"https://www.hmtechnologies.in/assets/images/shot-hospital.jpg","description":"Real-time clinic and hospital token queue management app with admin, doctor, receptionist, and patient dashboards, emergency priority, and live wait times.","creator":{"@type":"Organization","name":"HM Technologies","url":"https://www.hmtechnologies.in/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hmtechnologies.in/"},{"@type":"ListItem","position":2,"name":"Demos","item":"https://www.hmtechnologies.in/demos.html"},{"@type":"ListItem","position":3,"name":"Hospital Token System","item":"https://www.hmtechnologies.in/project-hospital.html"}]}]}</script>
+</head>
+<body id="top" data-shape="browser">
+<div class="prog"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<!-- PARTIAL:NAV:demos -->
+<header class="nav">
+  <a class="brand" href="index.html"><img src="assets/images/logo.png" alt="HM Technologies logo" width="34" height="34"><span>HM Technologies</span></a>
+  <nav class="links" aria-label="Pages">
+    <a href="index.html" data-nav="home">Home</a>
+    <a href="services.html" data-nav="services">Services</a>
+    <a href="demos.html" data-nav="demos" class="on" aria-current="page">Demos</a>
+    <a href="works.html" data-nav="works">Previous Works</a>
+    <a href="about.html" data-nav="about">About Us</a>
+    <a href="contact.html" data-nav="contact">Contact Us</a>
+  </nav>
+  <div class="nav-right">
+    <a class="btn book sm" data-call href="https://wa.me/919492077857?text=Hi%20HM%20Technologies%2C%20I%20want%20to%20book%20a%20call." target="_blank" rel="noopener noreferrer">Book a call <span class="ar">&rarr;</span></a>
+    <button class="burger" type="button" aria-label="Toggle navigation menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+<nav class="mobmenu" aria-label="Mobile menu">
+  <a href="index.html" data-nav="home"><small>01</small>Home</a>
+  <a href="services.html" data-nav="services"><small>02</small>Services</a>
+  <a href="demos.html" data-nav="demos" class="on" aria-current="page"><small>03</small>Demos</a>
+  <a href="works.html" data-nav="works"><small>04</small>Previous Works</a>
+  <a href="about.html" data-nav="about"><small>05</small>About Us</a>
+  <a href="contact.html" data-nav="contact"><small>06</small>Contact Us</a>
+</nav>
+<!-- /PARTIAL:NAV -->
+<main>
+<section class="hero sub"><div class="wrap">
+  <span class="eyebrow rv">Live Demo &middot; Clinic &amp; Hospital App</span>
+  <h1 class="h-xl" data-lines="Hospital|Token System"><span class="ln"><span>Hospital</span></span><span class="ln"><span>Token System</span></span></h1>
+  <p class="lead rv">A real-time digital token queue for clinics and hospitals with four role-based dashboards &mdash; admin, doctor, receptionist, and patient &mdash; built with React 18, Tailwind CSS, and Supabase.</p>
+  <div class="cta rv"><a class="btn fire" data-cfg="hospitalLiveUrl" href="https://hospital-token-system-henna.vercel.app/" target="_blank" rel="noopener noreferrer">Open live demo <span class="ar">&rarr;</span></a><a class="btn ghost" href="demos.html">All live demos</a></div>
+</div></section>
+
+<section class="sec" style="padding-top:20px"><div class="wrap">
+  <span class="kick rv">Live demo preview</span>
+  <div class="bframe-solo rv">
+    <div class="bbar"><i></i><i></i><i></i><span class="burl">hospital-token-system-henna.vercel.app</span></div>
+    <div class="vis shot" style="--g:linear-gradient(135deg,#0f93ad,#0EA8CC 60%,#17B978)"><img src="assets/images/shot-hospital.jpg" alt="Hospital Token System live queue dashboard screenshot"><span class="shot-tag">Hospital Token System &middot; Demo</span></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <span class="kick rv">About the demo</span>
+  <p class="statement" style="font-size:clamp(24px,3.4vw,48px)">Hospital Token System replaces crowded waiting lines with a live digital queue. Patients take a token and see their position and expected wait time. Reception, doctors and the admin each get their own dashboard, and emergency cases jump the queue automatically.</p>
+  <p class="lead rv" style="margin-top:34px;max-width:760px">We built it as an interactive demo of a real HM Technologies business app: role-based logins, live database sync, and mobile-ready dashboards anyone can test right now.</p>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <span class="kick rv">What is inside</span>
+  <h2 class="h-lg rv" style="margin-bottom:44px" data-chars="Built to be used">Built to be used</h2>
+  <div class="pfeat">
+    <div class="pfi rv" style="--d:0.00s"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.4"/><path d="M2.8 20c.5-3.8 3-6 6.2-6s5.7 2.2 6.2 6"/><circle cx="17" cy="9.5" r="2.6"/><path d="M15.5 14.4c2.9.2 5 2 5.5 5.6"/></svg></div><h3>Four dashboards</h3><p>Admin, doctor, receptionist, and patient each get a view tailored to their work.</p></div>
+    <div class="pfi rv" style="--d:0.08s"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5Z"/></svg></div><h3>Emergency priority</h3><p>Urgent cases move to the front of the queue automatically without manual juggling.</p></div>
+    <div class="pfi rv" style="--d:0.16s"><div class="ic"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v13c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-13M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/></svg></div><h3>Live wait times</h3><p>Queue position and estimated wait times sync in real time without refreshing.</p></div>
+  </div>
+  <div class="table-wrap rv">
+    <table class="data-table">
+      <thead><tr><th>Dashboard role</th><th>Primary capability</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Admin</strong></td><td>Monitor departments, doctors, daily token counts, and system configuration</td></tr>
+        <tr><td><strong>Receptionist</strong></td><td>Issue walk-in tokens, mark emergency priority, and manage check-ins</td></tr>
+        <tr><td><strong>Doctor</strong></td><td>Call next patient, complete consultations, and manage active queue status</td></tr>
+        <tr><td><strong>Patient</strong></td><td>Track live token position and estimated wait time from a phone</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="pjspec rv" style="margin-top:34px"><span class="kick" style="margin:0 10px 0 0">Tech stack</span><div class="stack on-light"><span>React 18</span><span>Vite</span><span>Tailwind CSS</span><span>Supabase</span></div></div>
+  <div class="links2 rv" style="margin-top:30px"><a class="btn blue" data-cfg="hospitalLiveUrl" href="https://hospital-token-system-henna.vercel.app/" target="_blank" rel="noopener noreferrer">Open live demo <span class="ar">&rarr;</span></a><a class="btn ghost" href="demos.html">All live demos</a></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <span class="kick rv">Next live demo</span>
+  <div class="nextp rv" data-wave="project-restaurant.html" style="--waveg:linear-gradient(135deg,#FF6B1A,#FFB020)" tabindex="0" role="link" aria-label="Open the Restaurant Website demo page"><div><small>Live Demo</small><h3>Restaurant Website</h3></div><span class="arw"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></div>
+  <p class="meta-updated">Last updated: <span data-updated>2026-11-28</span></p>
+</div></section>
+
+<!-- PARTIAL:CTA -->
+<section class="cta-band"><div class="wrap">
+  <span class="kick rv">Start here</span>
+  <h2 data-lines="Tell us|your <span class='grad'>problem</span>"><span class="ln"><span>Tell us</span></span><span class="ln"><span>your <span class="grad">problem</span></span></span></h2>
+  <p class="lead rv" style="margin:0 auto 34px">One WhatsApp message is enough. We reply with ideas and a clear plan, not a sales speech.</p>
+  <a class="btn fire rv" data-wa href="https://wa.me/919492077857?text=Hi%20HM%20Technologies%2C%20I%20want%20to%20talk%20about%20a%20project." target="_blank" rel="noopener noreferrer">Message us on WhatsApp <span class="ar">&rarr;</span></a>
+</div></section>
+<!-- /PARTIAL:CTA -->
+</main>
+<!-- PARTIAL:MODAL -->
+<div class="fmodal" id="fmodal" aria-hidden="true">
+  <div class="fmodal-bg" data-fclose></div>
+  <div class="fmodal-card" role="dialog" aria-modal="true" aria-labelledby="fmName">
+    <button class="fmodal-x" type="button" data-fclose aria-label="Close founder details">&times;</button>
+    <div class="fmodal-ph haspic" id="fmPh"><img class="fpic" src="assets/images/manoj.jpg" alt="Founder portrait"></div>
+    <h3 id="fmName">Founder</h3>
+    <p class="fm-tag" id="fmTag">Co-founder - HM Technologies</p>
+    <ul class="fm-facts" id="fmFacts"></ul>
+    <div class="fm-sec">Skills</div>
+    <div class="fm-tags" id="fmTags"></div>
+    <div class="fm-sec">Projects</div>
+    <div class="fm-projs" id="fmProjs"></div>
+    <a class="btn fire" id="fmCta" data-wa href="https://wa.me/919492077857?text=Hi%20HM%20Technologies%2C%20I%20want%20to%20talk%20about%20a%20project." target="_blank" rel="noopener noreferrer" style="margin-top:18px">Chat with us <span class="ar">&rarr;</span></a>
+  </div>
+</div>
+<!-- /PARTIAL:MODAL -->
+<!-- PARTIAL:FOOTER -->
+<footer><div class="wrap">
+  <div class="foot-top">
+    <div class="f-brand">
+      <a class="brand" href="index.html"><img src="assets/images/logo.png" alt="HM Technologies logo" width="34" height="34"><span>HM Technologies</span></a>
+      <p class="f-tag">Your Problem = Our Solution</p>
+      <p class="f-loc" data-loc>Andhra Pradesh, India</p>
+      <div class="soc-row">
+        <a class="soc" data-wa href="https://wa.me/919492077857?text=Hi%20HM%20Technologies%2C%20I%20want%20to%20talk%20about%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+        <a class="soc" href="mailto:hrushimanoj9@gmail.com" aria-label="Email HM Technologies" title="Email"><svg viewBox="0 0 24 24"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.4-.5L12 10.7 19.6 5H4.4Zm15.6 2.1-7.4 5.55a1 1 0 0 1-1.2 0L4 7.1V18.5c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V7.1Z"/></svg></a>
+        <a class="soc" href="tel:+919492077857" aria-label="Call N.Manoj" title="Call +91 94920 77857"><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2Z"/></svg></a>
+        <a class="soc" data-social="instagram" href="https://instagram.com" hidden aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+        <a class="soc" data-social="linkedin" href="https://linkedin.com" hidden aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        <a class="soc" data-social="youtube" href="https://youtube.com" hidden aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+      </div>
+    </div>
+    <nav class="f-col" aria-label="Footer pages">
+      <h6>Pages</h6>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="demos.html">Demos</a>
+      <a href="works.html">Previous Works</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+    <nav class="f-col" aria-label="Footer services">
+      <h6>What we build</h6>
+      <a href="services.html#svc-websites">Website development</a>
+      <a href="services.html#svc-android">Android app development</a>
+      <a href="services.html#svc-desktop">Desktop app development</a>
+      <a href="services.html#svc-ai-web">AI integration in websites</a>
+      <a href="services.html#svc-automations">AI automations</a>
+      <a href="services.html#svc-bots">AI bot agents</a>
+      <a href="services.html#svc-branding">AI branding videos</a>
+      <a href="services.html#svc-maps">Google Maps listing</a>
+      <a href="services.html#svc-vibe">Vibe coding guidance</a>
+      <a href="services.html#svc-webinars">Webinars on AI</a>
+      <a href="services.html#svc-voice">Voice agents</a>
+      <a href="services.html#svc-college">College projects</a>
+      <a href="services.html#svc-ai-dev">AI development guidance</a>
+    </nav>
+    <div class="f-col">
+      <h6>Talk to us</h6>
+      <a class="f-ph" data-wa href="https://wa.me/919492077857?text=Hi%20HM%20Technologies%2C%20I%20want%20to%20talk%20about%20a%20project." target="_blank" rel="noopener noreferrer">N.Manoj: +91 94920 77857</a>
+      <a class="f-ph" data-wa-h href="https://wa.me/919441572613?text=Hi%20HM%20Technologies%2C%20I%20want%20to%20talk%20about%20a%20project." target="_blank" rel="noopener noreferrer">B.Hrushikesh: +91 94415 72613</a>
+      <a class="f-mail" data-mail href="mailto:hrushimanoj9@gmail.com">hrushimanoj9@gmail.com</a>
+      <a class="f-call" data-call href="https://wa.me/919492077857?text=Hi%20HM%20Technologies%2C%20I%20want%20to%20book%20a%20call." target="_blank" rel="noopener noreferrer">Book a call &rarr;</a>
+    </div>
+  </div>
+  <div class="foot-bot">
+    <p class="legal">&copy; <span data-year>2026</span> HM Technologies. Built with care in Andhra Pradesh, India.</p>
+    <a href="#top" class="to-top" aria-label="Back to top">&#8593;</a>
+  </div>
+</div><div class="foot-mark" aria-hidden="true">HM TECHNOLOGIES</div></footer>
+<!-- /PARTIAL:FOOTER -->
+<script src="src/scripts/config.js"></script>
+<script src="assets/vendor/three.min.js"></script>
+<script src="src/scripts/app.js"></script>
+</body></html>

@@ -1,0 +1,59 @@
+# HM Technologies — Full Knowledge Reference (GEO / LLM Context)
+
+Last updated: 2026-11-28
+Canonical Website: https://www.hmtechnologies.in/
+Motto: Your Problem = Our Solution
+
+## Company Overview
+
+HM Technologies is a two-founder software and AI engineering team based in Andhra Pradesh, India, working online with local businesses, clinics, restaurants, startups, colleges, and students anywhere. Co-founders **N.Manoj** and **B.Hrushikesh** handle communication directly—no call centers, no outsourced account managers, and no automated sales gates.
+
+## Core Delivery Principles
+
+1. **Try Live Software First**: Prospects can inspect real live deployments ([Edu Skills AI](https://edu-skills-xi.vercel.app/), [Hospital Token System](https://hospital-token-system-henna.vercel.app/), and [Restaurant Website](https://restaurent-templete.netlify.app/)) before commissioning work.
+2. **Approve on Your Phone Before Launch**: Clients review working previews on their own device before anything goes live.
+3. **Plain Language Communication**: Explanations are provided in clear English or Telugu without confusing technical jargon.
+4. **Honest Scope & Third-Party Disclosures**: Pricing is quoted after scoping on a call or WhatsApp; free-tier hosting and third-party AI/database provider limits are disclosed upfront.
+
+## Detailed Service Catalog (13 Services)
+
+- **Website development**: Mobile-first websites with WhatsApp CTAs, Google Maps embeds, hosting setup, and SEO foundations.
+- **Android application development**: Role-based logins, live queue/order updates, cloud database, and admin panels.
+- **Desktop application development**: Windows software for billing, inventory, exports, and offline-capable workflows.
+- **AI integration in websites**: Embedded 24/7 customer assistants supporting English and Telugu using your business data.
+- **AI automations**: Scheduled jobs, nightly sales summaries, reminders, data entry, and follow-up workflows.
+- **AI bot agents (Telegram / WhatsApp)**: Automated replies, order taking, bookings, and reminders.
+- **AI branding videos**: Ad and social-media ready branding videos for small and growing businesses.
+- **Google Maps listing**: Business profile setup, photos, business hours, category tuning, and local discovery keywords.
+- **Guidance for vibe coding**: Live 1-on-1 beginner guidance over call or Google Meet.
+- **Webinars on AI**: Interactive sessions for colleges, student clubs, and teams in English or Telugu.
+- **Voice agents**: AI phone agents that answer questions, capture bookings, and run follow-up calls.
+- **College projects**: Mini and final-year software projects with working code, documentation support, and walkthroughs.
+- **AI development guidance**: Practical end-to-end training on building and deploying apps efficiently with AI tools.
+
+## Live Deployments & Proof
+
+### 1. Edu Skills AI (Delivered Client Project)
+- URL: https://edu-skills-xi.vercel.app/
+- Case Study: https://www.hmtechnologies.in/project-edu-skills.html
+- Stack: HTML, CSS, JavaScript, Firebase (cloud sync), Groq AI (chat assistant), Brevo (email reminders)
+- Verified Client Review (5/5): "Really good service with super-fast delivery! No problems or issues after submission. The quality of work was so impressive that it didn't even feel like a first-time service. Overall, a great experience with HM TECHNOLOGIES!"
+
+### 2. Hospital Token System (Live Demo)
+- URL: https://hospital-token-system-henna.vercel.app/
+- Details: https://www.hmtechnologies.in/project-hospital.html
+- Stack: React 18, Vite, Tailwind CSS, Supabase
+- Features: Admin, Doctor, Receptionist, and Patient dashboards; emergency queue priority; real-time wait time updates.
+
+### 3. Restaurant Website Template (Live Demo)
+- URL: https://restaurent-templete.netlify.app/
+- Details: https://www.hmtechnologies.in/project-restaurant.html
+- Stack: HTML, CSS, JavaScript, WhatsApp ordering
+- Features: Live menu search, veg/non-veg filter, price sort, shopping cart to WhatsApp message, table reservation form.
+
+## Contact Details
+
+- N.Manoj (Co-founder): +91 94920 77857 (Call / WhatsApp)
+- B.Hrushikesh (Co-founder): +91 94415 72613 (Call / WhatsApp)
+- Email: hrushimanoj9@gmail.com
+- Contact Page: https://www.hmtechnologies.in/contact.html

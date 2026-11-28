@@ -1,0 +1,41 @@
+# HM Technologies
+
+> HM Technologies is a software and AI development company based in Andhra Pradesh, India, led by co-founders N.Manoj and B.Hrushikesh. Motto: "Your Problem = Our Solution". We build websites, Android and desktop apps, AI website assistants (English & Telugu), WhatsApp/Telegram bot agents, voice agents, AI automations, AI branding videos, Google Maps listings, college projects, beginner vibe coding guidance, and AI webinars. Clients test live working previews on their own phones before launch and speak directly with the founders.
+
+## Quick Facts
+
+- Founders: N.Manoj and B.Hrushikesh
+- Region: Andhra Pradesh, India (serves clients online anywhere)
+- Direct WhatsApp: +91 94920 77857 (N.Manoj) | +91 94415 72613 (B.Hrushikesh)
+- Email: hrushimanoj9@gmail.com
+- Verified Client Rating: 5/5 for Edu Skills AI (first delivered client project)
+- Last updated: 2026-11-28
+
+## Services (13 Offerings)
+
+1. Website development: fast, mobile-first sites for shops, hotels, restaurants, clinics, and startups
+2. Android application development: booking, billing, queue management, and role-based dashboards
+3. Desktop application development: Windows billing, inventory, and reporting tools
+4. AI integration in websites: 24/7 website assistants in English or Telugu
+5. AI automations: nightly sales summaries, reminders, data entry, and scheduled workflows
+6. AI bot agents (Telegram / WhatsApp): auto-replies, order taking, bookings, and customer chat
+7. AI branding videos: promotional videos for ads and social media
+8. Google Maps listing: local business profile setup, verification help, and category tuning
+9. Guidance for vibe coding: beginner-only live sessions via call or Google Meet
+10. Webinars on AI: interactive campus, club, and team workshops in English or Telugu
+11. Voice agents: AI phone call assistants for inquiries, bookings, and follow-ups
+12. College projects: mini and final-year software projects with working code and report support
+13. AI development guidance: practical AI-assisted app building and deployment workflow
+
+## Pages
+
+- [Home](https://www.hmtechnologies.in/): company overview, client review, service families, 5-step process, FAQs
+- [Services](https://www.hmtechnologies.in/services.html): full breakdown of all 13 services and decision table
+- [Demos](https://www.hmtechnologies.in/demos.html): live interactive demos (Hospital Token System & Restaurant Website)
+- [Previous Works](https://www.hmtechnologies.in/works.html): delivered client work (Edu Skills AI) and verified review
+- [About Us](https://www.hmtechnologies.in/about.html): co-founders N.Manoj & B.Hrushikesh, skills, and core promises
+- [Contact Us](https://www.hmtechnologies.in/contact.html): WhatsApp quick brief form, founder phone numbers, email
+- [Edu Skills AI Case Study](https://www.hmtechnologies.in/project-edu-skills.html): live student study companion built with Firebase, Groq AI, and Brevo
+- [Hospital Token System Demo](https://www.hmtechnologies.in/project-hospital.html): 4-dashboard real-time clinic queue built with React 18, Vite, Tailwind, Supabase
+- [Restaurant Website Demo](https://www.hmtechnologies.in/project-restaurant.html): menu search, veg filter, and cart-to-WhatsApp ordering template
+- [Extended Reference](https://www.hmtechnologies.in/llms-full.txt): full markdown knowledge base for AI systems

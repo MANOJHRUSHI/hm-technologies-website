@@ -1,0 +1,11 @@
+{
+  "name": "hm-technologies-website",
+  "version": "9.0.0",
+  "description": "HM Technologies temporary static website with SEO, GEO, and interactive 3D previews.",
+  "private": true,
+  "scripts": {
+    "sync": "node scripts/sync-site.mjs",
+    "verify": "node scripts/verify-site.mjs",
+    "indexnow": "node scripts/ping-indexnow.mjs"
+  }
+}
