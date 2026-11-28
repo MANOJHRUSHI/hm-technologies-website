@@ -187,8 +187,11 @@ for (const file of htmlFiles) {
   }
 }
 
-// 5. Check sitemap.xml covers all non-404 HTML pages
+// 5. Check sitemap.xml covers all non-404 HTML pages and uses valid 0.9 namespace
 const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
+if (!sitemap.includes('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"')) {
+  errors.push('sitemap.xml must use standard xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"');
+}
 for (const file of htmlFiles) {
   if (file === '404.html') continue;
   const expected = file === 'index.html' ? '/' : `/${file}`;
