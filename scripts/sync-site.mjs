@@ -30,7 +30,9 @@ function renderNav(activeKey) {
   });
 }
 
-const htmlFiles = fs.readdirSync(root).filter((f) => f.endsWith('.html'));
+const htmlFiles = fs
+  .readdirSync(root)
+  .filter((f) => f.endsWith('.html') && !/^google[a-f0-9]+\.html$/i.test(f));
 
 for (const file of htmlFiles) {
   const full = path.join(root, file);

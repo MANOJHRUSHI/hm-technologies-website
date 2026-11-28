@@ -6,7 +6,9 @@ const root = process.cwd();
 const errors = [];
 const warnings = [];
 
-const htmlFiles = fs.readdirSync(root).filter((f) => f.endsWith('.html'));
+const htmlFiles = fs
+  .readdirSync(root)
+  .filter((f) => f.endsWith('.html') && !/^google[a-f0-9]+\.html$/i.test(f));
 if (htmlFiles.length === 0) {
   console.error('No HTML files found.');
   process.exit(1);
