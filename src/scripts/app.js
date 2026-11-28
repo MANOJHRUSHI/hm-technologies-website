@@ -168,6 +168,7 @@ if(HOVER&&!RM){
   (function loop(){cx+=(tx-cx)*.22;cy+=(ty-cy)*.22;cu.style.left=cx+'px';cu.style.top=cy+'px';requestAnimationFrame(loop)})();
   document.addEventListener('mouseover',function(e){cu.classList.toggle('big',!!e.target.closest('a,button,.btn,.dom,.work,.tile,.pcard,.fcard'))});
   $$('.btn').forEach(function(b){
+    if(b.closest('form.f'))return;
     b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.22)+'px,'+((e.clientY-r.top-r.height/2)*.32)+'px)'});
     b.addEventListener('mouseleave',function(){b.style.transform=''});
   });
@@ -217,6 +218,7 @@ addEventListener('scroll',glFade,{passive:true});addEventListener('resize',glFad
 var f=$('form.f');
 if(f){
   var ferr=f.querySelector('[data-err]');
+  var fsent=f.querySelector('[data-sent]');
   var lastSubmitTo='manoj';
   $$('button[type="submit"][data-to]',f).forEach(function(btn){
     btn.addEventListener('click',function(){lastSubmitTo=btn.getAttribute('data-to')||'manoj'});
@@ -264,15 +266,24 @@ if(f){
     $$('input,select,textarea',f).forEach(function(inp){if(!check(inp)&&!firstBad)firstBad=inp});
     if(firstBad){
       if(ferr){ferr.textContent='Please fix the highlighted fields above.';ferr.hidden=false;}
+      if(fsent)fsent.hidden=true;
       firstBad.focus();
       return;
     }
     if(ferr)ferr.hidden=true;
     var to=(e.submitter&&e.submitter.getAttribute('data-to'))||lastSubmitTo||'manoj';
     var d=new FormData(f);
-    var num=to==='hrushi'?C.hrushiNumber:C.whatsappNumber;
+    var num=(to==='hrushi'?C.hrushiNumber:C.whatsappNumber)||'919492077857';
+    var who=to==='hrushi'?'B.Hrushikesh':'N.Manoj';
     var m='Hi HM Technologies,\nName: '+d.get('name').trim()+'\nPhone: '+d.get('phone').trim()+'\nEmail: '+d.get('email').trim()+'\nService: '+d.get('type')+'\n\n'+d.get('msg').trim();
-    window.open('https://wa.me/'+num+'?text='+encodeURIComponent(m),'_blank','noopener');
+    var waUrl='https://wa.me/'+num+'?text='+encodeURIComponent(m);
+    if(fsent){
+      fsent.innerHTML='<span>Message ready for '+who+'.</span><a href="'+waUrl+'" target="_blank" rel="noopener noreferrer">Open WhatsApp &rarr;</a>';
+      fsent.hidden=false;
+    }
+    var tmp=document.createElement('a');
+    tmp.href=waUrl;tmp.target='_blank';tmp.rel='noopener noreferrer';
+    document.body.appendChild(tmp);tmp.click();tmp.remove();
   });
 }
 

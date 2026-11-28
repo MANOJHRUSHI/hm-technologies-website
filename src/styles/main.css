@@ -356,6 +356,7 @@ form.f label{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:
 form.f input,form.f select,form.f textarea{font:inherit;text-transform:none;letter-spacing:normal;font-weight:500;color:#fff;background:#ffffff10;border:1px solid #ffffff2b;border-radius:16px;padding:14px 16px;font-size:16px;outline:none;transition:border-color .3s,box-shadow .3s,background .3s;width:100%}
 form.f select option{color:#000}
 form.f input::placeholder,form.f textarea::placeholder{color:#a9a7cf99}
+form.f input:-webkit-autofill,form.f input:-webkit-autofill:hover,form.f input:-webkit-autofill:focus,form.f textarea:-webkit-autofill,form.f select:-webkit-autofill{-webkit-text-fill-color:#fff;-webkit-box-shadow:0 0 0 1000px #1e2554 inset;transition:background-color 5000s ease-in-out 0s;caret-color:#fff}
 form.f input:focus,form.f select:focus,form.f textarea:focus{border-color:var(--ember);background:#ffffff18}
 form.f textarea{min-height:120px;resize:vertical}
 .f .f-field-err{display:none;color:#ffd0d6;font-size:12.5px;font-weight:700;text-transform:none;letter-spacing:normal;margin-top:2px}
@@ -364,6 +365,10 @@ form.f textarea{min-height:120px;resize:vertical}
 .f label.ok input,.f label.ok select,.f label.ok textarea{border-color:var(--mint)}
 .f-summary-err{background:rgba(255,77,94,.18);border:1px solid rgba(255,107,125,.65);color:#ffd5da;padding:12px 15px;border-radius:14px;font-size:14px;font-weight:700;margin:0}
 .f-summary-err[hidden]{display:none}
+.f-sent{background:rgba(23,185,120,.16);border:1px solid rgba(23,185,120,.55);color:#d7ffef;padding:14px 16px;border-radius:14px;font-size:14px;font-weight:700;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.f-sent[hidden]{display:none}
+.f-sent a{color:#fff;background:var(--mint);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:800;white-space:nowrap}
+.f-sent a:hover{filter:brightness(1.08)}
 @keyframes fshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}55%{transform:translateX(5px)}80%{transform:translateX(-3px)}}
 .f-btns{display:grid;gap:10px;margin-top:4px}
 .f-pick{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mute-d);margin:4px 0 0}
