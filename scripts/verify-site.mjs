@@ -78,13 +78,17 @@ for (const file of htmlFiles) {
   }
 
   // Title check
+  const decodeEntities = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
   const titleMatch = html.match(/<title>([^<]+)<\/title>/i);
   if (!titleMatch || !titleMatch[1].trim()) {
     errors.push(`${file}: missing <title>`);
   } else {
-    const t = titleMatch[1].trim();
+    const t = decodeEntities(titleMatch[1].trim());
     if (seenTitles.has(t)) {
       errors.push(`${file}: duplicate <title> with ${seenTitles.get(t)}`);
+    }
+    if (t.length > 60) {
+      errors.push(`${file}: <title> is ${t.length} chars (keep <= 60)`);
     }
     seenTitles.set(t, file);
   }
@@ -94,11 +98,25 @@ for (const file of htmlFiles) {
   if (!descMatch || descMatch[1].trim().length < 50) {
     errors.push(`${file}: missing or too short meta description`);
   } else {
-    const d = descMatch[1].trim();
+    const d = decodeEntities(descMatch[1].trim());
     if (seenDescs.has(d)) {
       errors.push(`${file}: duplicate meta description with ${seenDescs.get(d)}`);
     }
+    if (d.length > 155) {
+      errors.push(`${file}: meta description is ${d.length} chars (keep <= 155)`);
+    }
     seenDescs.set(d, file);
+  }
+
+  if (file !== '404.html') {
+    const ogTitle = html.match(/<meta\s+property="og:title"\s+content="([^"]*)"/i);
+    if (!ogTitle || decodeEntities(ogTitle[1].trim()).length > 60) {
+      errors.push(`${file}: og:title missing or exceeds 60 chars`);
+    }
+    const ogDesc = html.match(/<meta\s+property="og:description"\s+content="([^"]*)"/i);
+    if (!ogDesc || decodeEntities(ogDesc[1].trim()).length > 125) {
+      errors.push(`${file}: og:description missing or exceeds 125 chars`);
+    }
   }
 
   // H1 check (must have non-empty visible text inside H1)
