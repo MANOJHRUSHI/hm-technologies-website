@@ -446,6 +446,10 @@ footer{padding:70px 0 0;border-top:1px solid var(--line);background:linear-gradi
   .nextp .arw{width:58px;height:58px}
   .sno{display:none}
 }
+@media (max-width:480px){
+  .h-xl{font-size:clamp(24px,7.2vw,34px)}
+  .mobmenu a{font-size:clamp(24px,6.8vw,32px);white-space:nowrap}
+}
 @media(max-width:360px){.nav .brand{font-size:12px;white-space:nowrap;gap:7px}.nav .brand img{width:28px;height:28px}.nav{padding-left:12px;gap:5px}}
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
