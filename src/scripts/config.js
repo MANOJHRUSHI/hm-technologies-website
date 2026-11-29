@@ -17,7 +17,7 @@ const HM_CONFIG = {
   siteUrl: "https://hm-technologies-ten.vercel.app",
   lastUpdated: "2026-11-28",
   socials: {
-    instagram: "",
+    instagram: "https://www.instagram.com/hmtech.india",
     linkedin: "",
     youtube: ""
   }
