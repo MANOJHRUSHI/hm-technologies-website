@@ -180,7 +180,7 @@ for (const file of htmlFiles) {
   // Check internal href / src / data-wave references
   for (const m of html.matchAll(/\b(?:href|src|data-wave)="([^"]+)"/gi)) {
     const val = m[1];
-    if (/^(https?:|mailto:|tel:)/.test(val)) continue;
+    if (/^(https?:|mailto:|tel:|\/_vercel\/)/.test(val)) continue;
     if (val.startsWith('#')) {
       const anchor = val.slice(1);
       if (anchor && !idIndex.get(file)?.has(anchor)) {
@@ -199,6 +199,9 @@ for (const file of htmlFiles) {
     }
   }
 
+  if (!html.includes('/_vercel/insights/script.js')) {
+    errors.push(`${file}: missing Vercel Web Analytics script`);
+  }
   // Check script/link references
   if (!html.includes('src/styles/main.css') || !html.includes('src/scripts/config.js') || !html.includes('src/scripts/app.js')) {
     warnings.push(`${file}: check stylesheet/script paths`);

@@ -18,6 +18,7 @@ const siteUrl = (siteUrlMatch ? siteUrlMatch[1] : 'https://www.hmtechnologies.in
 const lastUpdated = lastUpdatedMatch ? lastUpdatedMatch[1] : '2026-11-28';
 
 const partials = {
+  analytics: fs.readFileSync(path.join(root, 'partials', 'analytics.html'), 'utf8').trim(),
   nav: fs.readFileSync(path.join(root, 'partials', 'nav.html'), 'utf8').trim(),
   cta: fs.readFileSync(path.join(root, 'partials', 'cta-band.html'), 'utf8').trim(),
   modal: fs.readFileSync(path.join(root, 'partials', 'founder-modal.html'), 'utf8').trim(),
@@ -38,6 +39,10 @@ for (const file of htmlFiles) {
   const full = path.join(root, file);
   let html = fs.readFileSync(full, 'utf8');
 
+  html = html.replace(
+    /<!-- PARTIAL:ANALYTICS -->[\s\S]*?<!-- \/PARTIAL:ANALYTICS -->/g,
+    () => `<!-- PARTIAL:ANALYTICS -->\n${partials.analytics}\n<!-- /PARTIAL:ANALYTICS -->`
+  );
   html = html.replace(
     /<!-- PARTIAL:NAV(?::([a-z-]+))? -->[\s\S]*?<!-- \/PARTIAL:NAV -->/g,
     (_, key = '') => `<!-- PARTIAL:NAV:${key} -->\n${renderNav(key)}\n<!-- /PARTIAL:NAV -->`
